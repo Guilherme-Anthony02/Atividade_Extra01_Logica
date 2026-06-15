@@ -3,31 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Questão 01</title>
+    <title>Questão 03</title>
 
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/scripts_questao03extra.js" defer></script>   
-  
-
+    <script src="js/scripts_questao03extra.js" defer></script>
 </head>
-
 <body>
     <div id="geral">
-        <h3>Escreva um algoritmo que leia um número e informe se ele
-            é divisível por 3 e por 7.</h3>
+        <h3>Calcular Valor de Venda do Produto</h3>
 
         <form id="formulario">
-        <label for="numero">Informe um número</label>
-        <input type="number" name="numero" id="numero">
+            <label for="produto">Nome do Produto</label>
+            <input type="text" name="produto" id="produto" placeholder="Ex: Camiseta" required>
 
-        <button type="submit"> Calcular </button>
-        <button type="reset"> Limpar </button>
+            <label for="valorCompra">Valor da Compra (R$)</label>
+            <input type="number" name="valorCompra" id="valorCompra" step="0.01" placeholder="Ex: 25.50" required>
 
+            <button type="submit">Calcular Venda</button>
+            <button type="reset">Limpar</button>
         </form>
 
-        <div id="resultado">
-
+        <div id="resultado"></div>
     </div>
-</div>    
 </body>
 </html>

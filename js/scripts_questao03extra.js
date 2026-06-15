@@ -8,13 +8,25 @@ formDados.addEventListener('submit', (evt) => {
 
     const form_num = new FormData(formDados)
 
-    
-    let numero = parseFloat(form_num.get('numero'))
+    // Capturando os valores do formulário
+    let nomeProduto = form_num.get('produto')
+    let valorCompra = parseFloat(form_num.get('valorCompra'))
 
-    if(numero % 3 == 0 && numero % 7 == 0)
-        numero = " é divisível por 3 e 7"
-    else if(numero !== 0)
-        numero = "não é divisível por 3 e 7"   
-        
-    divResultado.innerHTML = `O número informado ${numero}.`
+    let taxaLucro = 0
+
+    // Lógica para definir a porcentagem de lucro baseada na tabela
+    if (valorCompra < 10.00) {
+        taxaLucro = 0.70 // 70%
+    } else if (valorCompra <= 30.00) {
+        taxaLucro = 0.50 // 50%
+    } else if (valorCompra <= 50.00) {
+        taxaLucro = 0.40 // 40%
+    } else {
+        taxaLucro = 0.30 // 30%
+    }
+
+    // Calculando o valor final da venda
+    let valorVenda = valorCompra + (valorCompra * taxaLucro)
+
+    divResultado.innerHTML = `Produto: ${nomeProduto} <br> Valor de Venda: ${valorVenda.toFixed(2)}`
 })

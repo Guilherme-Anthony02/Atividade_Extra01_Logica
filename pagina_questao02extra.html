@@ -3,31 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Questão 01</title>
+    <title>Questão 02</title>
 
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/scripts_questao02extra.js" defer></script>   
-  
+    <script src="js/scripts_questao02extra.js" defer></script>
 
 </head>
-
 <body>
     <div id="geral">
-        <h3>Escreva um algoritmo que leia um número e informe se ele
-            é divisível por 3 e por 7.</h3>
+        <h3>Escreva um algoritmo que valide o acesso de um usuário fornecendo um código de acesso e uma senha.</h3>
 
         <form id="formulario">
-        <label for="numero">Informe um número</label>
-        <input type="number" name="numero" id="numero">
+            <label for="codigo">Código de Acesso</label>
+            <input type="text" name="codigo" id="codigo" placeholder="Ex: ABCD1234" required>
 
-        <button type="submit"> Calcular </button>
-        <button type="reset"> Limpar </button>
+            <label for="senha">Senha</label>
+            <input type="password" name="senha" id="senha" placeholder="Ex: 1234" required>
+
+            <button type="submit"> Validar Acesso </button>
+            <button type="reset"> Limpar </button>
 
         </form>
 
-        <div id="resultado">
+        <div id="resultado"></div>
 
     </div>
-</div>    
 </body>
 </html>
